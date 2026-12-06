@@ -1,4 +1,4 @@
-# Comptia Exam Revision App
+# Comptia Core One Revision App
 
 #### Video Demo:
 
